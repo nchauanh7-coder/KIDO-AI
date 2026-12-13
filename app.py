@@ -21,7 +21,7 @@ LOI_CHAO = "Chào bạn, mình là KIDO Shopmate, trợ lý AI của KIDO. Mình
 CAU_HOI_GOI_Y = [
     "Dầu đậu nành Tường An chai 1L có giá nhập bao nhiêu?",
     "Tôi đặt hàng giao nội thành, đơn bao nhiêu tiền thì được miễn phí vận chuyển?",
-    "Đổi size có mất phí không?",
+    "Tôi phát hiện chai dầu bị rò rỉ ở nắp khi sản phẩm vẫn còn hạn sử dụng thì có được đổi không?",
 ]
 GOI_Y_O_NHAP = "Nhắn tin"
 HOTLINE = "1900 05678"
