@@ -19,8 +19,8 @@ TEN_BOT = "KIDO Shopmate"
 TRANG_THAI = "Trợ lý AI · trả lời trong vài giây"
 LOI_CHAO = "Chào bạn, mình là KIDO Shopmate, trợ lý AI của KIDO. Mình giải đáp về đặt hàng, giao hàng, đổi trả và bảo hành."
 CAU_HOI_GOI_Y = [
-    "Mình có bao lâu để trả hàng?",
-    "Phí giao hàng bao nhiêu?",
+    "Dầu đậu nành Tường An chai 1L có giá nhập bao nhiêu?",
+    "Tôi đặt hàng giao nội thành, đơn bao nhiêu tiền thì được miễn phí vận chuyển?",
     "Đổi size có mất phí không?",
 ]
 GOI_Y_O_NHAP = "Nhắn tin"
